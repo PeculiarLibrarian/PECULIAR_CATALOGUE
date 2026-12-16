@@ -2,8 +2,8 @@
 
 **Author:** S.M. Gitandu, BS (*The Peculiar Librarian*)  
 **Runtime Harness:** `PECULIAR_NEW_RUNTIME` (`test-mixed-heading-table-rdf-shacl.sh`, `loader.clj`, `spatial-structure`, `content-structure.clj`, `hierarchical-structure.clj`, `tabular-structure.clj`)  
-**Canonical Hub:** `[https://peculiarlibrary.com](https://peculiarlibrary.com)`  
-**Catalogue Repository:** `[https://github.com/PeculiarLibrarian/PECULIAR_CATALOGUE](https://github.com/PeculiarLibrarian/PECULIAR_CATALOGUE)`
+**Canonical Hub:** `https://peculiarlibrary.com`  
+**Catalogue Repository:** `https://github.com/PeculiarLibrarian/PECULIAR_CATALOGUE`
 
 ---
 
@@ -70,4 +70,4 @@ ALL MIXED-FIXTURE RDF AND SHACL ASSERTIONS PASSED
 
 ## 4. Commissions, Audits & Engineering Inquiries
 
-**S.M. Gitandu, BS | The Peculiar Librarian** — Knowledge graph and information systems engineering in Clojure and Apache Jena (`[https://peculiarlibrary.com](https://peculiarlibrary.com)`, `peculiarlibrarian@gmail.com`). Available for execution-backed technical articles (CoderLegion / editorial commissions), scoped structural & SHACL provenance audits (Contra), and knowledge-graph / data infrastructure roles.
+**S.M. Gitandu, BS | The Peculiar Librarian** — Knowledge graph and information systems engineering in Clojure and Apache Jena (`https://peculiarlibrary.com`, `peculiarlibrarian@gmail.com`). Available for execution-backed technical articles (CoderLegion / editorial commissions), scoped structural & SHACL provenance audits (Contra), and knowledge-graph / data infrastructure roles.
